@@ -1,9 +1,9 @@
-generated_at: '2026-12-01T09:47:47.215061+00:00'
+generated_at: '2026-12-02T16:39:14.099316+00:00'
 sources:
 - category: regulation_and_policy
   name: 厚労省 医療情報システム安全管理ガイドライン
   url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html
-  fetched_at: '2026-12-01T09:47:36.755162+00:00'
+  fetched_at: '2026-12-02T16:39:06.668760+00:00'
   items:
   - title: 医療情報システムのクラウド化
     id: sha1:3970e3c558f178a1913073b59c55cdc7a16a6bfd
@@ -20,7 +20,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html#h2_free3
-    change_type: updated
+    change_type: unchanged
   - title: 医療分野の情報化に関する法令、ガイドライン、通知等
     id: sha1:8394fa76fa519f696a5d0c3e6af1fa9e71ef4d51
     date: '2026-12-01'
@@ -36,7 +36,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html#h2_free4
-    change_type: updated
+    change_type: unchanged
   - title: 地域医療情報連携ネットワークに関する調査・通知等
     id: sha1:2d3400a8d8a33a2795c54396efcc989dea582d8e
     date: '2026-12-01'
@@ -52,7 +52,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html#h2_free6
-    change_type: updated
+    change_type: unchanged
   - title: 【交付要綱】（案）地域診療情報連携推進費補助金（医療情報システムのクラウド化に伴う検討事業）［165KB］
     id: sha1:2187b4cd872d8df73abc6c9121dcf31d77fa4147
     date: null
@@ -105,7 +105,7 @@ sources:
 - category: regulation_and_policy
   name: PMDA（医療機器・審査/通知）
   url: https://www.pmda.go.jp/review-services/inspections/0001.html
-  fetched_at: '2026-12-01T09:47:41.056874+00:00'
+  fetched_at: '2026-12-02T16:39:09.112160+00:00'
   items:
   - title: "æ\x83\Nå ±æ\x8F\x90ä¾\x9Bæ¥­å\x8B\x99"
     id: sha1:4cacbbf80b61496a53c29d34197e02deba69add0
@@ -226,7 +226,7 @@ sources:
 - category: funding_and_grants
   name: AMED（公募）
   url: https://www.amed.go.jp/koubo/index.html
-  fetched_at: '2026-12-01T09:47:44.859208+00:00'
+  fetched_at: '2026-12-02T16:39:11.852177+00:00'
   items:
   - title: 海外事業所
     id: sha1:60dcfa19924ec548f8efb773f1e12d68a6342886
@@ -247,7 +247,7 @@ sources:
       type: web
       publisher: AMED
       link: https://www.amed.go.jp/aboutus/katsudou.html
-    change_type: updated
+    change_type: unchanged
   - title: 事業・推進部門
     id: sha1:79aa54c7982941e696359f320a4d7f331ea510f7
     date: null
@@ -307,7 +307,7 @@ sources:
       type: web
       publisher: AMED
       link: https://www.amed.go.jp/aboutus/hyouka_unei.html
-    change_type: new
+    change_type: unchanged
   - title: 日本医療研究開発大賞 日本医療研究開発機構理事長賞（AMED理事長賞）
     id: sha1:bc7fdcb4f3d3211296237da3bb8a08c63e892c96
     date: null
@@ -469,5 +469,5 @@ sources:
 - category: funding_and_grants
   name: JST（公募）
   url: https://www.jst.go.jp/koubo/
-  fetched_at: '2026-12-01T09:47:45.815300+00:00'
+  fetched_at: '2026-12-02T16:39:12.906536+00:00'
   items: []
