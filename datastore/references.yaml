@@ -1,9 +1,9 @@
-generated_at: '2026-12-03T20:56:34.754707+00:00'
+generated_at: '2026-12-04T10:35:01.462272+00:00'
 sources:
 - category: regulation_and_policy
   name: 厚労省 医療情報システム安全管理ガイドライン
   url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html
-  fetched_at: '2026-12-03T20:56:25.576313+00:00'
+  fetched_at: '2026-12-04T10:34:52.184361+00:00'
   items:
   - title: 医療情報システムのクラウド化
     id: sha1:3970e3c558f178a1913073b59c55cdc7a16a6bfd
@@ -105,7 +105,7 @@ sources:
 - category: regulation_and_policy
   name: PMDA（医療機器・審査/通知）
   url: https://www.pmda.go.jp/review-services/inspections/0001.html
-  fetched_at: '2026-12-03T20:56:28.762584+00:00'
+  fetched_at: '2026-12-04T10:34:55.615442+00:00'
   items:
   - title: "æ\x83\Nå ±æ\x8F\x90ä¾\x9Bæ¥­å\x8B\x99"
     id: sha1:4cacbbf80b61496a53c29d34197e02deba69add0
@@ -226,7 +226,7 @@ sources:
 - category: funding_and_grants
   name: AMED（公募）
   url: https://www.amed.go.jp/koubo/index.html
-  fetched_at: '2026-12-03T20:56:32.312157+00:00'
+  fetched_at: '2026-12-04T10:34:59.002724+00:00'
   items:
   - title: 海外事業所
     id: sha1:60dcfa19924ec548f8efb773f1e12d68a6342886
@@ -460,7 +460,7 @@ sources:
       AMEDについて 開閉ボタン AMEDについて 理事長挨拶 機構概要 理念、運営方針等 中長期計画・年度計画・報告等 海外事業所 国内外機関との連携 事業・推進部門
       事業紹介 開閉ボタン 事業紹介 事業の評価・運営体制 疾患研究の推進 統合プロジェクト（PJ）／SCARDA 医薬品PJ 医療機器・ヘルスケアPJ 再生・細胞医療・遺伝子治療PJ
       感染症PJ データ利活用・ライフ…
-    deadline: '2026-11-26'
+    deadline: '2026-12-04'
     citation:
       type: web
       publisher: AMED
@@ -469,5 +469,5 @@ sources:
 - category: funding_and_grants
   name: JST（公募）
   url: https://www.jst.go.jp/koubo/
-  fetched_at: '2026-12-03T20:56:33.409956+00:00'
+  fetched_at: '2026-12-04T10:35:00.026968+00:00'
   items: []
