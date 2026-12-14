@@ -1,9 +1,9 @@
-generated_at: '2026-12-13T09:01:00.008453+00:00'
+generated_at: '2026-12-14T09:26:05.722624+00:00'
 sources:
 - category: regulation_and_policy
   name: 厚労省 医療情報システム安全管理ガイドライン
   url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html
-  fetched_at: '2026-12-13T09:00:50.028319+00:00'
+  fetched_at: '2026-12-14T09:25:58.094170+00:00'
   items:
   - title: 医療情報システムのクラウド化
     id: sha1:3970e3c558f178a1913073b59c55cdc7a16a6bfd
@@ -20,7 +20,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html#h2_free3
-    change_type: new
+    change_type: unchanged
   - title: 医療分野の情報化に関する法令、ガイドライン、通知等
     id: sha1:8394fa76fa519f696a5d0c3e6af1fa9e71ef4d51
     date: '2026-12-01'
@@ -36,7 +36,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html#h2_free4
-    change_type: new
+    change_type: unchanged
   - title: 地域医療情報連携ネットワークに関する調査・通知等
     id: sha1:2d3400a8d8a33a2795c54396efcc989dea582d8e
     date: '2026-12-01'
@@ -52,7 +52,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html#h2_free6
-    change_type: new
+    change_type: unchanged
   - title: 【交付要綱】（案）地域診療情報連携推進費補助金（医療情報システムのクラウド化に伴う検討事業）［165KB］
     id: sha1:2187b4cd872d8df73abc6c9121dcf31d77fa4147
     date: null
@@ -68,7 +68,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/content/10800000/001672267.pdf
-    change_type: new
+    change_type: unchanged
   - title: 【公募要領】地域診療情報連携推進費補助金（医療情報システムのクラウド化に伴う検討事業）［129KB］
     id: sha1:1293f71004e65f49a3dec362e8488dfe8619eafe
     date: null
@@ -84,7 +84,7 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/content/10800000/001671535.pdf
-    change_type: new
+    change_type: unchanged
   - title: 【Q&A】地域診療情報連携推進費補助金（医療情報システムのクラウド化に伴う検討事業）［403KB］
     id: sha1:05ba5455a8488385a88d6f694a98d0f090361765
     date: null
@@ -101,11 +101,11 @@ sources:
       type: web
       publisher: MHLW
       link: https://www.mhlw.go.jp/content/10800000/001672569.pdf
-    change_type: new
+    change_type: unchanged
 - category: regulation_and_policy
   name: PMDA（医療機器・審査/通知）
   url: https://www.pmda.go.jp/review-services/inspections/0001.html
-  fetched_at: '2026-12-13T09:00:53.595555+00:00'
+  fetched_at: '2026-12-14T09:26:00.806779+00:00'
   items:
   - title: "æ\x83\Nå ±æ\x8F\x90ä¾\x9Bæ¥­å\x8B\x99"
     id: sha1:4cacbbf80b61496a53c29d34197e02deba69add0
@@ -226,7 +226,7 @@ sources:
 - category: funding_and_grants
   name: AMED（公募）
   url: https://www.amed.go.jp/koubo/index.html
-  fetched_at: '2026-12-13T09:00:57.544247+00:00'
+  fetched_at: '2026-12-14T09:26:03.751069+00:00'
   items:
   - title: 海外事業所
     id: sha1:60dcfa19924ec548f8efb773f1e12d68a6342886
@@ -435,7 +435,7 @@ sources:
     doc_type: call
     key_facts:
     - '含意: 公募'
-    summary: "PK\x03\x04\x14�\b\b\b� `p]������������\x13���[Content_Types].xmlŖ�n�0\x10\
+    summary: "PK\x03\x04\x14�\b\b\b�|_�]������������\x13���[Content_Types].xmlŖ�n�0\x10\
       �_%�\"\x06���\b � [$�\x03�x \x16�my���; P J%�\x04q�����3�G� �E -!�q6\x11��-\"\
       �����\x12�9~k=�\bIY�rg!\x11\e@1���\e\x0F\x18q��DdD�IJL3(\x14�΃e�ԅB\x11o�Lz���\
       \ d��~���\x04�ZT�\x10�� L�\"��y��L�\b�}nRE,K.�>J�rөIA�tQpH�>�Ҙ\x01P��>\x18�\x14\
@@ -445,7 +445,7 @@ sources:
       type: web
       publisher: AMED
       link: https://www.amed.go.jp/content/000117274.xlsx
-    change_type: unchanged
+    change_type: updated
   - title: 公募予告一覧
     id: sha1:1ba4313958604359b495600c883ad9a61e30a47c
     date: null
@@ -460,7 +460,7 @@ sources:
       AMEDについて 開閉ボタン AMEDについて 理事長挨拶 機構概要 理念、運営方針等 中長期計画・年度計画・報告等 海外事業所 国内外機関との連携 事業・推進部門
       事業紹介 開閉ボタン 事業紹介 事業の評価・運営体制 疾患研究の推進 統合プロジェクト（PJ）／SCARDA 医薬品PJ 医療機器・ヘルスケアPJ 再生・細胞医療・遺伝子治療PJ
       感染症PJ データ利活用・ライフ…
-    deadline: '2026-12-07'
+    deadline: '2026-12-14'
     citation:
       type: web
       publisher: AMED
@@ -469,5 +469,5 @@ sources:
 - category: funding_and_grants
   name: JST（公募）
   url: https://www.jst.go.jp/koubo/
-  fetched_at: '2026-12-13T09:00:58.591999+00:00'
+  fetched_at: '2026-12-14T09:26:04.607708+00:00'
   items: []
