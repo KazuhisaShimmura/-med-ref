@@ -1,9 +1,9 @@
-generated_at: '2026-12-28T00:50:16.391194+00:00'
+generated_at: '2026-12-29T03:33:01.976760+00:00'
 sources:
 - category: regulation_and_policy
   name: 厚労省 医療情報システム安全管理ガイドライン
   url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/index.html
-  fetched_at: '2026-12-28T00:50:04.761146+00:00'
+  fetched_at: '2026-12-29T03:32:49.988661+00:00'
   items:
   - title: 医療情報システムのクラウド化
     id: sha1:3970e3c558f178a1913073b59c55cdc7a16a6bfd
@@ -105,7 +105,7 @@ sources:
 - category: regulation_and_policy
   name: PMDA（医療機器・審査/通知）
   url: https://www.pmda.go.jp/review-services/inspections/0001.html
-  fetched_at: '2026-12-28T00:50:08.246369+00:00'
+  fetched_at: '2026-12-29T03:32:53.623693+00:00'
   items:
   - title: "æ\x83\Nå ±æ\x8F\x90ä¾\x9Bæ¥­å\x8B\x99"
     id: sha1:4cacbbf80b61496a53c29d34197e02deba69add0
@@ -226,7 +226,7 @@ sources:
 - category: funding_and_grants
   name: AMED（公募）
   url: https://www.amed.go.jp/koubo/index.html
-  fetched_at: '2026-12-28T00:50:13.856360+00:00'
+  fetched_at: '2026-12-29T03:32:59.375920+00:00'
   items:
   - title: 海外事業所
     id: sha1:60dcfa19924ec548f8efb773f1e12d68a6342886
@@ -469,5 +469,5 @@ sources:
 - category: funding_and_grants
   name: JST（公募）
   url: https://www.jst.go.jp/koubo/
-  fetched_at: '2026-12-28T00:50:15.027129+00:00'
+  fetched_at: '2026-12-29T03:33:00.475533+00:00'
   items: []
